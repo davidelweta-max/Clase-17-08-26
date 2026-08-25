@@ -21,6 +21,6 @@ import app1
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('inicio/', include(inicio.urls)),
-    path('app1/', include(app1.urls)),
+    path('inicio/', include("inicio.urls")),
+    path('app1/', include("app1.urls")),
 ]
